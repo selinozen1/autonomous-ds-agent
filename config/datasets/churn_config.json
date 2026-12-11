@@ -1,0 +1,14 @@
+{
+  "dataset_name": "Bank Customer Churn Prediction",
+  "dataset_path": "data/Bank Customer Churn Prediction.csv",
+  "target_column": "churn",
+  "task_type": "binary_classification",
+  "domain": "churn",
+  "metric_policy": "business_recall_precision",
+  "feature_policy": "churn_specific",
+  "target_metric": 0.80,
+  "max_retries": 7,
+  "precision_floor": 0.55,
+  "recall_target": 0.80,
+  "report_path": "outputs/reports/final_report.txt"
+}

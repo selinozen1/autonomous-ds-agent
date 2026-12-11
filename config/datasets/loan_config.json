@@ -1,0 +1,19 @@
+{
+  "dataset_name": "Loan Default Prediction",
+  "dataset_path": "C:/Users/Selin/Downloads/Loan_default.csv/Loan_default.csv",
+  "target_column": "Default",
+  "task_type": "binary_classification",
+  "domain": "loan",
+  "metric_policy": "imbalanced_classification",
+  "feature_policy": "generic",
+  "target_metric": 0.80,
+  "max_retries": 5,
+  "precision_floor": 0.50,
+  "recall_target": 0.80,
+  "drop_columns": ["LoanID"],
+  "report_path": "outputs/reports/loan_report.txt",
+  "recall_margin": 0.005,
+  "tie_epsilon": 0.003,
+  "min_precision_floor": 0.35,
+  "precision_tolerance_ratio": 0.80
+}

@@ -1,0 +1,14 @@
+{
+  "dataset_name": "Credit Card Fraud Detection",
+  "dataset_path": "data/creditcard.csv",
+  "target_column": "Class",
+  "task_type": "binary_classification",
+  "domain": "fraud",
+  "metric_policy": "imbalanced_classification",
+  "feature_policy": "generic",
+  "target_metric": 0.85,
+  "max_retries": 4,
+  "precision_floor": 0.50,
+  "recall_target": 0.85,
+  "report_path": "outputs/reports/fraud_report.txt"
+}
